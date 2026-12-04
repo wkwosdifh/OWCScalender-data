@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-04T05:51:40Z",
- "nextUpdateUtc": "2026-12-04T07:05:00Z",
+ "updatedAt": "2026-12-04T14:41:03Z",
+ "nextUpdateUtc": "2026-12-05T06:50:00Z",
  "events": [],
  "matches": [
   {
@@ -708,125 +708,80 @@
    "format": "FT2",
    "startUtc": "2026-12-04T05:35:00Z",
    "timeTbd": false,
-   "status": "upcoming",
+   "status": "finished",
    "teamA": "TM",
    "teamB": "SSG",
-   "scoreA": null,
-   "scoreB": null,
-   "streams": [
-    {
-     "type": "twitch",
-     "url": "https://www.twitch.tv/Overwatch_Esports"
-    },
-    {
-     "type": "youtube",
-     "url": "https://liquipedia.net/overwatch/Special:Stream/youtube/overwatchleague"
-    }
-   ],
+   "scoreA": 1,
+   "scoreB": 2,
+   "streams": [],
    "sourceUrl": "https://liquipedia.net/overwatch/Overwatch_Champions_Series/2026/World_Finals",
    "namuUrl": "https://namu.wiki/w/2026%20%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98%20%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EC%9B%94%EB%93%9C%20%ED%8C%8C%EC%9D%B4%EB%84%90"
   },
   {
-   "id": "owcs-world-finals-202612040650-tl-vl",
+   "id": "owcs-world-finals-202612040715-tl-vl",
    "category": "intl",
    "event": "OWCS World Finals",
    "phase": "",
    "format": "FT2",
-   "startUtc": "2026-12-04T06:50:00Z",
+   "startUtc": "2026-12-04T07:15:00Z",
    "timeTbd": false,
-   "status": "upcoming",
+   "status": "finished",
    "teamA": "TL",
    "teamB": "VL",
-   "scoreA": null,
-   "scoreB": null,
-   "streams": [
-    {
-     "type": "twitch",
-     "url": "https://www.twitch.tv/Overwatch_Esports"
-    },
-    {
-     "type": "youtube",
-     "url": "https://liquipedia.net/overwatch/Special:Stream/youtube/overwatchleague"
-    }
-   ],
+   "scoreA": 2,
+   "scoreB": 1,
+   "streams": [],
    "sourceUrl": "https://liquipedia.net/overwatch/Overwatch_Champions_Series/2026/World_Finals",
    "namuUrl": "https://namu.wiki/w/2026%20%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98%20%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EC%9B%94%EB%93%9C%20%ED%8C%8C%EC%9D%B4%EB%84%90"
   },
   {
-   "id": "owcs-world-finals-202612040805-peps-ag",
+   "id": "owcs-world-finals-202612040855-peps-ag",
    "category": "intl",
    "event": "OWCS World Finals",
    "phase": "",
    "format": "FT2",
-   "startUtc": "2026-12-04T08:05:00Z",
+   "startUtc": "2026-12-04T08:55:00Z",
    "timeTbd": false,
-   "status": "upcoming",
+   "status": "finished",
    "teamA": "PEPS",
    "teamB": "AG",
-   "scoreA": null,
-   "scoreB": null,
-   "streams": [
-    {
-     "type": "twitch",
-     "url": "https://www.twitch.tv/Overwatch_Esports"
-    },
-    {
-     "type": "youtube",
-     "url": "https://liquipedia.net/overwatch/Special:Stream/youtube/overwatchleague"
-    }
-   ],
+   "scoreA": 2,
+   "scoreB": 0,
+   "streams": [],
    "sourceUrl": "https://liquipedia.net/overwatch/Overwatch_Champions_Series/2026/World_Finals",
    "namuUrl": "https://namu.wiki/w/2026%20%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98%20%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EC%9B%94%EB%93%9C%20%ED%8C%8C%EC%9D%B4%EB%84%90"
   },
   {
-   "id": "owcs-world-finals-202612040930-dal-tbd",
+   "id": "owcs-world-finals-202612041020-dal-ssg",
    "category": "intl",
    "event": "OWCS World Finals",
    "phase": "",
    "format": "FT3",
-   "startUtc": "2026-12-04T09:30:00Z",
+   "startUtc": "2026-12-04T10:20:00Z",
    "timeTbd": false,
-   "status": "upcoming",
+   "status": "finished",
    "teamA": "DAL",
-   "teamB": "TBD",
-   "scoreA": null,
-   "scoreB": null,
-   "streams": [
-    {
-     "type": "twitch",
-     "url": "https://www.twitch.tv/Overwatch_Esports"
-    },
-    {
-     "type": "youtube",
-     "url": "https://liquipedia.net/overwatch/Special:Stream/youtube/overwatchleague"
-    }
-   ],
+   "teamB": "SSG",
+   "scoreA": 3,
+   "scoreB": 1,
+   "streams": [],
    "sourceUrl": "https://liquipedia.net/overwatch/Overwatch_Champions_Series/2026/World_Finals",
    "namuUrl": "https://namu.wiki/w/2026%20%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98%20%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EC%9B%94%EB%93%9C%20%ED%8C%8C%EC%9D%B4%EB%84%90"
   },
   {
-   "id": "owcs-world-finals-202612041105-tbd-tbd",
+   "id": "owcs-world-finals-202612041210-peps-tl",
    "category": "intl",
    "event": "OWCS World Finals",
    "phase": "",
    "format": "FT3",
-   "startUtc": "2026-12-04T11:05:00Z",
+   "startUtc": "2026-12-04T12:10:00Z",
    "timeTbd": false,
-   "status": "upcoming",
-   "teamA": "TBD",
-   "teamB": "TBD",
-   "scoreA": null,
-   "scoreB": null,
-   "streams": [
-    {
-     "type": "twitch",
-     "url": "https://www.twitch.tv/Overwatch_Esports"
-    },
-    {
-     "type": "youtube",
-     "url": "https://liquipedia.net/overwatch/Special:Stream/youtube/overwatchleague"
-    }
-   ],
+   "status": "finished",
+   "teamA": "PEPS",
+   "teamB": "TL",
+   "scoreA": 2,
+   "scoreB": 3,
+   "streams": [],
    "sourceUrl": "https://liquipedia.net/overwatch/Overwatch_Champions_Series/2026/World_Finals",
    "namuUrl": "https://namu.wiki/w/2026%20%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98%20%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EC%9B%94%EB%93%9C%20%ED%8C%8C%EC%9D%B4%EB%84%90"
   },
@@ -883,33 +838,7 @@
    "namuUrl": "https://namu.wiki/w/2026%20%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98%20%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EC%9B%94%EB%93%9C%20%ED%8C%8C%EC%9D%B4%EB%84%90"
   },
   {
-   "id": "owcs-world-finals-202612050600-tbd-tbd",
-   "category": "intl",
-   "event": "OWCS World Finals",
-   "phase": "",
-   "format": "FT3",
-   "startUtc": "2026-12-05T06:00:00Z",
-   "timeTbd": false,
-   "status": "upcoming",
-   "teamA": "TBD",
-   "teamB": "TBD",
-   "scoreA": null,
-   "scoreB": null,
-   "streams": [
-    {
-     "type": "twitch",
-     "url": "https://www.twitch.tv/Overwatch_Esports"
-    },
-    {
-     "type": "youtube",
-     "url": "https://liquipedia.net/overwatch/Special:Stream/youtube/overwatchleague"
-    }
-   ],
-   "sourceUrl": "https://liquipedia.net/overwatch/Overwatch_Champions_Series/2026/World_Finals",
-   "namuUrl": "https://namu.wiki/w/2026%20%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98%20%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EC%9B%94%EB%93%9C%20%ED%8C%8C%EC%9D%B4%EB%84%90"
-  },
-  {
-   "id": "owcs-world-finals-202612050730-tbd-tbd",
+   "id": "owcs-world-finals-202612050730-tbd-dal",
    "category": "intl",
    "event": "OWCS World Finals",
    "phase": "",
@@ -918,7 +847,7 @@
    "timeTbd": false,
    "status": "upcoming",
    "teamA": "TBD",
-   "teamB": "TBD",
+   "teamB": "DAL",
    "scoreA": null,
    "scoreB": null,
    "streams": [
@@ -935,7 +864,7 @@
    "namuUrl": "https://namu.wiki/w/2026%20%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98%20%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EC%9B%94%EB%93%9C%20%ED%8C%8C%EC%9D%B4%EB%84%90"
   },
   {
-   "id": "owcs-world-finals-202612050915-tbd-tbd",
+   "id": "owcs-world-finals-202612050915-tbd-tl",
    "category": "intl",
    "event": "OWCS World Finals",
    "phase": "",
@@ -944,7 +873,7 @@
    "timeTbd": false,
    "status": "upcoming",
    "teamA": "TBD",
-   "teamB": "TBD",
+   "teamB": "TL",
    "scoreA": null,
    "scoreB": null,
    "streams": [
@@ -967,6 +896,32 @@
    "phase": "",
    "format": "FT3",
    "startUtc": "2026-12-05T11:00:00Z",
+   "timeTbd": false,
+   "status": "upcoming",
+   "teamA": "TBD",
+   "teamB": "TBD",
+   "scoreA": null,
+   "scoreB": null,
+   "streams": [
+    {
+     "type": "twitch",
+     "url": "https://www.twitch.tv/Overwatch_Esports"
+    },
+    {
+     "type": "youtube",
+     "url": "https://liquipedia.net/overwatch/Special:Stream/youtube/overwatchleague"
+    }
+   ],
+   "sourceUrl": "https://liquipedia.net/overwatch/Overwatch_Champions_Series/2026/World_Finals",
+   "namuUrl": "https://namu.wiki/w/2026%20%EC%98%A4%EB%B2%84%EC%9B%8C%EC%B9%98%20%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%20%EC%8B%9C%EB%A6%AC%EC%A6%88%20%EC%9B%94%EB%93%9C%20%ED%8C%8C%EC%9D%B4%EB%84%90"
+  },
+  {
+   "id": "owcs-world-finals-202612060600-tbd-tbd",
+   "category": "intl",
+   "event": "OWCS World Finals",
+   "phase": "",
+   "format": "FT3",
+   "startUtc": "2026-12-06T06:00:00Z",
    "timeTbd": false,
    "status": "upcoming",
    "teamA": "TBD",
